@@ -1,3 +1,5 @@
+## 19.11.2026
+
 - how the distributions work
   - pareto distribution
   - gumbel distribution
@@ -23,3 +25,7 @@
 - do we compute the interpolation every time we perform a query?
 
 - why the heuristic error uses the $l_i^2$ normalization factor?
+
+## 22.11.2026
+
+- co je to one way mergeability?
