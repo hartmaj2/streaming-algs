@@ -1,0 +1,1 @@
+Maybe it would be better to describe what the distributions actually are. It is slightly hinted by the last sentence "on inputs consisting of a small number of distinct items only"
